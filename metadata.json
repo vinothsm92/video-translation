@@ -1,0 +1,10 @@
+{
+  "name": "Video translation",
+  "description": "A powerful video translation tool specifically designed for Indian regional languages. Upload Hindi, Telugu, Kannada, Tamil, or Malayalam videos and receive instant English transcriptions and translations powered by Gemini 3 Flash.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

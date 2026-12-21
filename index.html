@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Video translation</title>
+  <meta name="description" content="A powerful video translation tool specifically designed for Indian regional languages. Upload Hindi, Telugu, Kannada, Tamil, or Malayalam videos and receive instant English transcriptions and translations powered by Gemini 3 Flash.">
+  <meta property="og:title" content="Video translation">
+  <meta property="og:description" content="A powerful video translation tool specifically designed for Indian regional languages. Upload Hindi, Telugu, Kannada, Tamil, or Malayalam videos and receive instant English transcriptions and translations powered by Gemini 3 Flash.">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+    };
+    (function () {
+      try {
+        var savedTheme = localStorage.getItem('indic_theme');
+        if (savedTheme === 'light') {
+          document.documentElement.classList.remove('dark');
+        } else {
+          document.documentElement.classList.add('dark');
+        }
+      } catch (e) {
+        document.documentElement.classList.add('dark');
+      }
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    html.dark {
+      color-scheme: dark;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f8fafc;
+      color: #0f172a;
+      transition: background-color 0.2s ease, color 0.2s ease;
+    }
+
+    html.dark body {
+      background-color: #020617;
+      color: #f1f5f9;
+    }
+    
+    @keyframes shake {
+      0%, 100% { transform: translateX(0); }
+      10%, 30%, 50%, 70%, 90% { transform: translateX(-5px); }
+      20%, 40%, 60%, 80% { transform: translateX(5px); }
+    }
+    
+    .animate-shake {
+      animation: shake 0.6s cubic-bezier(.36,.07,.19,.97) both;
+    }
+
+    /* Custom Horizontal Queue Scrollbar */
+    .custom-queue-scrollbar::-webkit-scrollbar {
+      height: 6px;
+    }
+    .custom-queue-scrollbar::-webkit-scrollbar-track {
+      background: #f1f5f9;
+      border-radius: 9999px;
+    }
+    .custom-queue-scrollbar::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    .custom-queue-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+    html.dark .custom-queue-scrollbar::-webkit-scrollbar-track {
+      background: #0f172a;
+    }
+    html.dark .custom-queue-scrollbar::-webkit-scrollbar-thumb {
+      background: #334155;
+    }
+    html.dark .custom-queue-scrollbar::-webkit-scrollbar-thumb:hover {
+      background: #475569;
+    }
+    .no-select {
+      user-select: none;
+      -webkit-user-select: none;
+    }
+  </style>
+<script type="importmap">
+{
+  "imports": {
+    "react": "https://esm.sh/react@^19.2.3",
+    "react-dom/": "https://esm.sh/react-dom@^19.2.3/",
+    "react/": "https://esm.sh/react@^19.2.3/"
+  }
+}
+</script>
+<link rel="stylesheet" href="/index.css">
+</head>
+<body>
+  <div id="root"></div>
+<script type="module" src="/index.tsx"></script>
+</body>
+</html>
